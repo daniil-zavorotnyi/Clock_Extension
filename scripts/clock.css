@@ -1,0 +1,68 @@
+.widget_extension {
+    font-family: Arial, Helvetica, sans-serif !important;
+    position: fixed !important;
+    top: 20px;
+    left: 20px;
+    max-width: 100px !important;
+    z-index: 2147483630 !important;
+    font-size: 25px !important;
+    background-color: transparent !important;
+    color: white !important; 
+    text-align: center !important;
+    line-height: 1 !important;
+}
+
+.clock_extension {
+    display: flex !important;
+    align-items: center !important;    
+    justify-content: center !important;
+    font-family: Arial, Helvetica, sans-serif !important;
+    z-index: 2147483647 !important;
+    font-size: 25px !important;
+    min-width: 100px;
+    background-color: rgb(0, 109, 177) !important;
+    height: 60px !important;
+    border-radius: 10px !important;
+    padding: 0 20px !important;
+    text-align: center !important;
+    line-height: 1 !important;
+    margin-bottom: 20px;
+}
+
+.timer_extension {
+    display: flex;
+    align-items: center !important;    
+    justify-content: center !important;
+    font-family: Arial, Helvetica, sans-serif !important;
+    z-index: 2147483647 !important;
+    font-size: 25px;
+    min-width: 100px;
+    background-color: rgb(0, 109, 177);
+    height: 60px;
+    border-radius: 10px !important;
+    padding: 0 20px !important;
+    text-align: center !important;
+    line-height: 1 !important;
+}
+
+.clock_extension.hidden {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+}
+
+div.widget_extension {
+    color: white !important;
+}
+
+div.clock_extension {
+    color: white !important;
+}
+
+div.timer_extension {
+    color: white !important;
+}
+
+.widget_extension.hidden {
+    display: none !important;
+}

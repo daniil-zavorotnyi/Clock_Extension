@@ -1,0 +1,12 @@
+.flex {
+    display: flex;
+    gap: 10px;
+}
+
+.timerDiv {
+    gap: 0px;
+}
+
+.timerInput {
+    width: 40px;
+}
